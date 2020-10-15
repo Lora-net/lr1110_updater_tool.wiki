@@ -1,1 +1,15 @@
-Welcome to the lr1110_updater_tool wiki!
+# Welcome to the Wiki
+
+## Binaries
+
+### Update to transceiver
+
+| Version | File |
+| ------ | ------ |
+| lr1110_trx_0x0303 | [lr1110_updater_tool_v1.1.0_trx_0x0303.bin](files/updater-tool/lr1110_updater_tool_v1.1.0_trx_0x0303.bin) |
+
+### Update to modem
+
+| Version | File |
+| ------ | ------ |
+| lr1110_modem_v1.0.7 | [lr1110_updater_tool_v1.1.0_modem_v1.0.7.bin](files/updater-tool/lr1110_updater_tool_v1.1.0_modem_v1.0.7.bin) |
