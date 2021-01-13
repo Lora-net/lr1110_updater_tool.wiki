@@ -6,6 +6,7 @@
 
 | Version | File |
 | ------ | ------ |
+| lr1110_trx_0x0304 | [lr1110_updater_tool_v1.2.0_trx_0x0304.bin](files/updater-tool/lr1110_updater_tool_v1.2.0_trx_0x0304.bin) |
 | lr1110_trx_0x0303 | [lr1110_updater_tool_v1.1.0_trx_0x0303.bin](files/updater-tool/lr1110_updater_tool_v1.1.0_trx_0x0303.bin) |
 
 ### Update to modem
